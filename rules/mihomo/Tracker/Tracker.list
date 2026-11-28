@@ -36,7 +36,7 @@ http://116.9.207.226:6969/announce
 
 http://119.28.71.45:8080/announce
 
-http://123.245.62.56:6969/announce
+http://123.245.62.58:6969/announce
 
 http://129.146.193.240:6699/announce
 
@@ -116,6 +116,8 @@ http://171.104.226.87:6969/announce
 
 http://177.172.66.244:6969/announce
 
+http://178.162.242.56:6969/announce
+
 http://179.100.24.134:6969/announce
 
 http://180.97.219.76:8070/announce
@@ -180,9 +182,9 @@ http://211.20.122.47:6969/announce
 
 http://211.22.29.93/announce
 
-http://211.75.205.187:6969/announce
-
 http://211.75.205.188/announce
+
+http://211.75.205.188:6969/announce
 
 http://211.75.210.221:6969/announce
 
@@ -307,8 +309,6 @@ http://66691337.xyz:6969/announce
 http://75.127.14.224:2710/announce
 
 http://79.137.198.96:6969/announce
-
-http://82.192.67.238:6969/announce
 
 http://83.31.190.19:6969/announce
 
@@ -1638,6 +1638,8 @@ udp://11.rarbg.com:80/announce
 
 udp://119.28.71.45:8080/announce
 
+udp://123.245.62.58:6969/announce
+
 udp://135.125.106.92:6969/announce
 
 udp://135.125.198.235:1984/announce
@@ -1675,6 +1677,8 @@ udp://173.249.201.201:6969/announce
 udp://176.31.250.174:6969/announce
 
 udp://177.172.66.244:6969/announce
+
+udp://178.162.242.56:6969/announce
 
 udp://178.170.48.154:1337/announce
 
@@ -1718,13 +1722,11 @@ udp://207.241.226.111:6969/announce
 
 udp://207.241.231.226:6969/announce
 
-udp://208.83.20.20:6969/announce
-
 udp://209.126.11.233:6969/announce
 
 udp://209.141.59.25:6969/announce
 
-udp://211.75.205.187:6969/announce
+udp://211.75.205.188:6969/announce
 
 udp://211.75.205.188:80/announce
 
@@ -1734,7 +1736,7 @@ udp://212.42.38.197:6969/announce
 
 udp://217.30.10.77:6969/announce
 
-udp://217.60.21.180:6969/announce
+udp://217.60.21.96:6969/announce
 
 udp://23.137.251.45:6969/announce
 
@@ -1753,8 +1755,6 @@ udp://37.187.111.136:6969/announce
 udp://37.187.95.112:6969/announce
 
 udp://37.59.48.81:6969/announce
-
-udp://38.180.157.12:2715/announce
 
 udp://43.250.54.126:6969/announce
 
@@ -1802,8 +1802,6 @@ udp://6ahddutb1ucc3cp.ru:6969/announce
 
 udp://74.119.149.136:6969/announce
 
-udp://82.192.67.238:6969/announce
-
 udp://82.65.115.10:6969/announce
 
 udp://83.102.180.21:80/announce
@@ -1817,8 +1815,6 @@ udp://88.99.2.212:6969/announce
 udp://89.36.216.8:6969/announce
 
 udp://91.211.5.21:6969/announce
-
-udp://91.216.110.53:451/announce
 
 udp://93.104.214.40:6969/announce
 
@@ -2185,6 +2181,8 @@ udp://tracker.0x.tf:6969/announce
 udp://tracker.0x7c0.com:6969/announce
 
 udp://tracker.1h.is:1337/announce
+
+udp://tracker.23794.top:6969/announce
 
 udp://tracker.4.babico.name.tr:3131/announce
 

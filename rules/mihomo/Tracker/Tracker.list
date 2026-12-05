@@ -116,6 +116,8 @@ http://171.104.226.87:6969/announce
 
 http://177.112.215.226:6969/announce
 
+http://178.162.242.56:6969/announce
+
 http://179.100.24.134:6969/announce
 
 http://180.97.219.76:8070/announce
@@ -146,7 +148,7 @@ http://189.0.196.51:6969/announce
 
 http://189.110.233.96:6969/announce
 
-http://190.22.34.84:1337/announce
+http://190.22.59.205:1337/announce
 
 http://192.3.165.191:6969/announce
 
@@ -180,9 +182,11 @@ http://211.20.122.47:6969/announce
 
 http://211.22.29.93/announce
 
+http://211.75.205.187:6969/announce
+
 http://211.75.205.188/announce
 
-http://211.75.210.221:6969/announce
+http://211.75.205.188:6969/announce
 
 http://211.75.29.254:6969/announce
 
@@ -303,8 +307,6 @@ http://66691337.xyz:6969/announce
 http://75.127.14.224:2710/announce
 
 http://79.137.198.96:6969/announce
-
-http://82.192.67.238:6969/announce
 
 http://83.31.190.19:6969/announce
 
@@ -779,6 +781,8 @@ http://siwserver.duckdns.org:9900/announce
 http://smurfsoft.com:6969/announce
 
 http://speedtest.iperson.xyz:6969/announce
+
+http://static.nyap2p.com:8080/announce
 
 http://sukebei.tracker.wf:8888/announce
 
@@ -1456,6 +1460,8 @@ https://tracker.foreverpirates.co/announce
 
 https://tracker.gbitt.info/announce
 
+https://tracker.gcrenwp.top/announce
+
 https://tracker.guguan.us.kg/announce
 
 https://tracker.h3o2.me/announce
@@ -1598,6 +1604,8 @@ https://ttk.pp.ua/announce
 
 https://ttracker.just-h.party/announce
 
+https://tycho.sytes.net/announce
+
 https://voxhost.fr/announce
 
 https://w.wwwww.wtf/announce
@@ -1640,6 +1648,10 @@ udp://135.125.106.92:6969/announce
 
 udp://135.125.198.235:1984/announce
 
+udp://135.125.236.64:6969/announce
+
+udp://138.186.10.167:1337/announce
+
 udp://143.20.154.228:42069/announce
 
 udp://143.20.154.229:42069/announce
@@ -1674,6 +1686,8 @@ udp://176.31.250.174:6969/announce
 
 udp://177.112.215.226:6969/announce
 
+udp://178.162.242.56:6969/announce
+
 udp://178.170.48.154:1337/announce
 
 udp://178.239.19.29:80/announce
@@ -1696,7 +1710,7 @@ udp://185.44.82.25:1337/announce
 
 udp://185.87.45.163:6969/announce
 
-udp://190.22.34.84:1337/announce
+udp://190.22.59.205:1337/announce
 
 udp://192.95.46.115:6969/announce
 
@@ -1720,9 +1734,9 @@ udp://209.126.11.233:6969/announce
 
 udp://209.141.59.25:6969/announce
 
-udp://211.75.205.188:80/announce
+udp://211.75.205.187:6969/announce
 
-udp://211.75.210.221:6969/announce
+udp://211.75.205.188:80/announce
 
 udp://211.75.29.254:6969/announce
 
@@ -1730,11 +1744,13 @@ udp://212.42.38.197:6969/announce
 
 udp://217.30.10.77:6969/announce
 
+udp://217.60.21.180:6969/announce
+
 udp://23.137.251.45:6969/announce
 
 udp://23.157.120.14:6969/announce
 
-udp://23.81.36.29:6969/announce
+udp://23.81.36.49:6969/announce
 
 udp://23.94.174.203:1337/announce
 
@@ -1751,8 +1767,6 @@ udp://37.187.111.136:6969/announce
 udp://37.187.95.112:6969/announce
 
 udp://37.59.48.81:6969/announce
-
-udp://38.180.157.12:2715/announce
 
 udp://43.250.54.126:6969/announce
 
@@ -1773,8 +1787,6 @@ udp://47.ip-51-68-199.eu:6969/announce
 udp://5.196.67.51:6969/announce
 
 udp://5.196.89.204:6969/announce
-
-udp://5.255.124.190:6969/announce
 
 udp://51.15.26.25:6969/announce
 
@@ -1804,8 +1816,6 @@ udp://6ahddutb1ucc3cp.ru:6969/announce
 
 udp://74.119.149.136:6969/announce
 
-udp://82.192.67.238:6969/announce
-
 udp://82.65.115.10:6969/announce
 
 udp://83.102.180.21:80/announce
@@ -1816,11 +1826,11 @@ udp://88.80.28.7:6969/announce
 
 udp://88.99.2.212:6969/announce
 
+udp://89.234.156.205:451/announce
+
 udp://89.36.216.8:6969/announce
 
 udp://91.211.5.21:6969/announce
-
-udp://91.216.110.53:451/announce
 
 udp://93.104.214.40:6969/announce
 
@@ -2251,6 +2261,8 @@ udp://tracker.evergarden.uk:1914/announce
 udp://tracker.ex.ua:80/announce
 
 udp://tracker.farted.net:6969/announce
+
+udp://tracker.fastpeer.top:6969/announce
 
 udp://tracker.filemail.com:6969/announce
 

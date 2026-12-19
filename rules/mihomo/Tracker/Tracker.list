@@ -36,7 +36,7 @@ http://116.9.207.226:6969/announce
 
 http://119.28.71.45:8080/announce
 
-http://123.245.62.58:6969/announce
+http://123.245.62.40:6969/announce
 
 http://129.146.193.240:6699/announce
 
@@ -180,7 +180,9 @@ http://211.20.122.47:6969/announce
 
 http://211.22.29.93/announce
 
-http://211.75.205.188/announce
+http://211.75.205.187/announce
+
+http://211.75.205.187:6969/announce
 
 http://211.75.210.221:6969/announce
 
@@ -1646,13 +1648,7 @@ udp://135.125.198.235:1984/announce
 
 udp://135.125.236.64:6969/announce
 
-udp://135.126.26.82:6969/announce
-
-udp://138.186.10.167:1337/announce
-
 udp://143.20.154.228:42069/announce
-
-udp://143.20.154.229:42069/announce
 
 udp://144.91.88.22:6969/announce
 
@@ -1692,8 +1688,6 @@ udp://184.174.97.26:6969/announce
 
 udp://185.102.219.163:6969/announce
 
-udp://185.121.168.96:1337/announce
-
 udp://185.181.60.155:80/announce
 
 udp://185.181.60.67:80/announce
@@ -1730,17 +1724,21 @@ udp://207.241.231.226:6969/announce
 
 udp://209.126.11.233:6969/announce
 
+udp://209.141.59.16:6969/announce
+
 udp://209.141.59.25:6969/announce
 
-udp://211.75.205.188:80/announce
+udp://211.75.205.187:6969/announce
 
-udp://211.75.210.221:6969/announce
+udp://211.75.205.187:80/announce
 
 udp://211.75.29.254:6969/announce
 
 udp://212.42.38.197:6969/announce
 
 udp://217.30.10.77:6969/announce
+
+udp://221.153.216.56:8081/announce
 
 udp://23.137.251.45:6969/announce
 
@@ -1760,11 +1758,7 @@ udp://37.187.95.112:6969/announce
 
 udp://37.59.48.81:6969/announce
 
-udp://38.180.157.12:2715/announce
-
 udp://43.250.54.126:6969/announce
-
-udp://45.134.88.121:6969/announce
 
 udp://45.137.199.107:6969/announce
 
@@ -1806,15 +1800,11 @@ udp://60.172.236.18:6969/announce
 
 udp://65.109.28.17:6969/announce
 
-udp://65.109.28.33:6969/announce
-
 udp://6ahddutb1ucc3cp.ru:6969/announce
 
 udp://74.119.149.136:6969/announce
 
 udp://82.65.115.10:6969/announce
-
-udp://83.102.180.21:80/announce
 
 udp://85.159.231.214:1212/announce
 
@@ -1826,11 +1816,11 @@ udp://88.99.2.212:6969/announce
 
 udp://89.149.242.167:6969/announce
 
+udp://89.234.156.205:451/announce
+
 udp://89.36.216.8:6969/announce
 
 udp://91.211.5.21:6969/announce
-
-udp://91.216.110.53:451/announce
 
 udp://93.104.214.40:6969/announce
 
@@ -2427,8 +2417,6 @@ udp://ttk2.nbaonlineservice.com:6969/announce
 udp://uabits.today:6990/announce
 
 udp://udp-tracker.adgk.net:6969/announce
-
-udp://udp.tracker.linvk.com:6969/announce
 
 udp://udp1.torrust-tracker-demo.com:6969/announce
 

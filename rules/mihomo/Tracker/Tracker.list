@@ -114,9 +114,9 @@ http://171.104.226.31:6969/announce
 
 http://171.104.226.87:6969/announce
 
-http://179.100.24.134:6969/announce
+http://177.68.44.239:6969/announce
 
-http://179.118.133.24:6969/announce
+http://179.100.24.134:6969/announce
 
 http://180.97.219.76:8070/announce
 
@@ -146,7 +146,7 @@ http://189.0.196.51:6969/announce
 
 http://189.110.233.96:6969/announce
 
-http://190.22.56.137:1337/announce
+http://190.22.63.167:1337/announce
 
 http://192.3.165.191:6969/announce
 
@@ -180,9 +180,9 @@ http://211.20.122.47:6969/announce
 
 http://211.22.29.93/announce
 
-http://211.75.205.188:6969/announce
+http://211.75.205.188/announce
 
-http://211.75.210.221/announce
+http://211.75.205.188:6969/announce
 
 http://211.75.210.221:6969/announce
 
@@ -1648,6 +1648,8 @@ udp://135.125.236.64:6969/announce
 
 udp://143.20.154.228:42069/announce
 
+udp://143.20.154.229:42069/announce
+
 udp://144.91.88.22:6969/announce
 
 udp://148.251.53.72:6969/announce
@@ -1676,11 +1678,11 @@ udp://173.249.201.201:6969/announce
 
 udp://176.31.250.174:6969/announce
 
+udp://177.68.44.239:6969/announce
+
 udp://178.170.48.154:1337/announce
 
 udp://178.239.19.29:80/announce
-
-udp://179.118.133.24:6969/announce
 
 udp://184.174.97.26:6969/announce
 
@@ -1700,11 +1702,9 @@ udp://185.44.82.25:1337/announce
 
 udp://185.87.45.163:6969/announce
 
-udp://190.22.56.137:1337/announce
+udp://190.22.63.167:1337/announce
 
 udp://192.95.46.115:6969/announce
-
-udp://192.99.100.68:6969/announce
 
 udp://193.218.118.90:1337/announce
 
@@ -1722,15 +1722,13 @@ udp://207.241.226.111:6969/announce
 
 udp://207.241.231.226:6969/announce
 
-udp://208.83.20.20:6969/announce
-
 udp://209.126.11.233:6969/announce
 
 udp://209.141.59.25:6969/announce
 
-udp://211.75.210.221:6969/announce
+udp://211.75.205.188:80/announce
 
-udp://211.75.210.221:80/announce
+udp://211.75.210.221:6969/announce
 
 udp://211.75.29.254:6969/announce
 
@@ -1738,13 +1736,9 @@ udp://212.42.38.197:6969/announce
 
 udp://217.30.10.77:6969/announce
 
-udp://221.153.216.56:8081/announce
-
 udp://23.137.251.45:6969/announce
 
 udp://23.157.120.14:6969/announce
-
-udp://23.94.174.203:1337/announce
 
 udp://31.59.141.120:6969/announce
 
@@ -1824,11 +1818,11 @@ udp://88.99.2.212:6969/announce
 
 udp://89.149.242.167:6969/announce
 
+udp://89.234.156.205:451/announce
+
 udp://89.36.216.8:6969/announce
 
 udp://91.211.5.21:6969/announce
-
-udp://91.216.110.53:451/announce
 
 udp://93.104.214.40:6969/announce
 
@@ -1941,6 +1935,8 @@ udp://discover.curiousfacts.blog:6969/announce
 udp://download.nerocloud.me:6969/announce
 
 udp://ds32244.seedhost.eu:6969/announce
+
+udp://edgev.duckdns.org:6969/announce
 
 udp://elementsbrowser.com:6969/announce
 
@@ -2195,6 +2191,8 @@ udp://tracker.0x.tf:6969/announce
 udp://tracker.0x7c0.com:6969/announce
 
 udp://tracker.1h.is:1337/announce
+
+udp://tracker.23794.top:6969/announce
 
 udp://tracker.4.babico.name.tr:3131/announce
 

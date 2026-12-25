@@ -2,6 +2,8 @@ http://00.mercax.com:443/announce
 
 http://00.xxtor.com:443/announce
 
+http://004430.xyz/announce
+
 http://0123456789nonexistent.com/announce
 
 http://0d.kebhana.mx:443/announce
@@ -34,7 +36,7 @@ http://116.9.207.226:6969/announce
 
 http://119.28.71.45:8080/announce
 
-http://123.245.62.40:6969/announce
+http://123.245.62.58:6969/announce
 
 http://129.146.193.240:6699/announce
 
@@ -180,7 +182,7 @@ http://211.22.29.93/announce
 
 http://211.75.205.187/announce
 
-http://211.75.205.187:6969/announce
+http://211.75.205.188:6969/announce
 
 http://211.75.210.221:6969/announce
 
@@ -803,6 +805,8 @@ http://t1.pow7.com/announce
 http://t2.pow7.com/announce
 
 http://taciturn-shadow.spb.ru:6969/announce
+
+http://teju4nkpyit6uwwgcrvnl44zsx7jbcbkl6bj3zua2h6lu76doayq.b32.i2p/announce
 
 http://thetracker.org/announce
 
@@ -1622,6 +1626,8 @@ https://zer0day.000webhostapp.com/announce
 
 udp://10.rarbg.com/announce
 
+udp://100.53.183.248:810/announce
+
 udp://103.122.21.50:6969/announce
 
 udp://103.27.158.117:1914/announce
@@ -1638,8 +1644,6 @@ udp://11.rarbg.com:80/announce
 
 udp://119.28.71.45:8080/announce
 
-udp://123.245.62.40:6969/announce
-
 udp://135.125.106.92:6969/announce
 
 udp://135.125.198.235:1984/announce
@@ -1649,6 +1653,8 @@ udp://135.125.236.64:6969/announce
 udp://138.186.10.167:1337/announce
 
 udp://143.20.154.228:42069/announce
+
+udp://143.20.154.229:42069/announce
 
 udp://144.91.88.22:6969/announce
 
@@ -1661,8 +1667,6 @@ udp://151.242.104.187:80/announce
 udp://156.234.201.18:80/announce
 
 udp://158.101.161.60:3131/announce
-
-udp://159.146.99.45:6969/announce
 
 udp://160.30.240.158:1337/announce
 
@@ -1708,6 +1712,8 @@ udp://190.22.63.167:1337/announce
 
 udp://192.95.46.115:6969/announce
 
+udp://192.99.100.68:6969/announce
+
 udp://193.218.118.90:1337/announce
 
 udp://193.37.214.12:6969/announce
@@ -1730,9 +1736,7 @@ udp://209.141.59.16:6969/announce
 
 udp://209.141.59.25:6969/announce
 
-udp://211.75.210.221:6969/announce
-
-udp://211.75.210.221:80/announce
+udp://211.75.205.187:80/announce
 
 udp://211.75.29.254:6969/announce
 
@@ -1756,9 +1760,9 @@ udp://37.187.95.112:6969/announce
 
 udp://37.59.48.81:6969/announce
 
-udp://43.250.54.126:6969/announce
+udp://38.180.157.12:2715/announce
 
-udp://45.134.88.121:6969/announce
+udp://43.250.54.126:6969/announce
 
 udp://45.137.199.107:6969/announce
 
@@ -1797,8 +1801,6 @@ udp://51.81.222.188:6969/announce
 udp://52.58.128.163:6969/announce
 
 udp://6.pocketnet.app:6969/announce
-
-udp://60.172.236.18:6969/announce
 
 udp://65.109.28.17:6969/announce
 
@@ -2146,6 +2148,8 @@ udp://t2.itrus.su:1212/announce
 
 udp://tamas3.ynh.fr:6969/announce
 
+udp://teju4nkpyit6uwwgcrvnl44zsx7jbcbkl6bj3zua2h6lu76doayq.b32.i2p:6969/announce
+
 udp://thagoat.rocks:6969/announce
 
 udp://theodoric.fr:6969/announce
@@ -2287,6 +2291,8 @@ udp://tracker.istole.it:80/announce
 udp://tracker.ixuexi.click:6969/announce
 
 udp://tracker.k.vu:6969/announce
+
+udp://tracker.kagami.blog:810/announce
 
 udp://tracker.lelux.fi:6969/announce
 
